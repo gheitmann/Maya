@@ -8,11 +8,11 @@ custom MayaType fonts, weather media, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Maya-1.0.0.999-MP139.mpe1`, 67,582,374 bytes, 1,596 files |
+| Package | `Maya-1.0.1.0-MP139.mpe1`, 67,934,140 bytes, 1,598 files |
 | Extension GUID | `9f1e9fd5-bab9-4827-b8cc-4fc4cf0f25fe` |
-| SHA-256 | `e09a4a350fdbc7706f7a7dce53391fd985baae80f8bf5c857ef8765eb5ccaf0b` |
+| SHA-256 | `32ac1e2fdcf6dbf329b67acc096fde158ff663c73d768cc1d5264ff14bb5a8de` |
 | Static audit | 308 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 92 unresolved texture names are plugin/logo assets |
-| Client test | x64 and x86: `Main: Skin is Maya using theme Skin default`; real skin loaded (`Skin Folder ...\data\skin\Maya`); Basic Home renders blue light-ray background, date and clean static menu (My TV selected, Videos, Plugins, Music, Radio, Pictures, Settings); no #topitem/#homeitem placeholders |
+| Client test | x64 and x86: `Main: Skin is Maya using theme Skin default`; real skin loaded (`Skin Folder ...\data\skin\Maya`); Maya BasicHome plugin logs `Skin found`; Basic Home renders dynamic config menu around selected Live TV (Weather, Plugins, Live TV, Series, Movies), clock/date; original gamepad/remote action handling active |
 
 ## Port changes
 
@@ -25,9 +25,11 @@ custom MayaType fonts, weather media, logos and plugin window skins.
   2497 -> 50910, settings general 705 -> 1016, topbar home 3004 -> 3005.
 - Mapped 12 undefined plugin-skin fonts to existing Maya fonts (Segoe Light,
   font11-16/13, dingbats, mediastream).
-- The old Maya BasicHome plugin does not run on 1.39; Basic Home now has a
-  static MediaPortal menu (My TV, Videos, Plugins, Music, Radio, Pictures,
-  Settings) and hides the empty plugin property labels.
+- **Original Maya BasicHome plugin restored:** the plugin from the 2010 package is
+  included with its `CompatibleVersion` metadata updated to MediaPortal 1.39;
+  `MayaSkin.xml` is installed to `%Config%`. Basic Home uses the original
+  plugin-driven menu (Live TV, Series, Movies, Music, Settings, Pictures,
+  Weather, Plugins) with background images and submenu properties.
 - Outdated bundled 2010 plugins/config (MovingPictures, Cornerstone, language
   files, MayaSkin.xml, base DLLs) are omitted; original skin files, custom
   files and fonts are kept.

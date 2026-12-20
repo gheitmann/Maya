@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<profile>
+  <section name="MayaBasicHome">
+    <entry name="menuItemHyperlink0">1</entry>
+    <entry name="menuItemHyperlink1">9811</entry>
+    <entry name="menuItemHyperlink2">96742</entry>
+    <entry name="menuItemHyperlink3">501</entry>
+    <entry name="menuItemHyperlink4">4</entry>
+    <entry name="menuItemHyperlink5">2</entry>
+    <entry name="menuItemHyperlink6">2600</entry>
+    <entry name="enWeather">1</entry>
+    <entry name="enRSS">1</entry>
+    <entry name="biggerFonts">0</entry>
+    <entry name="biggerMiniguide">0</entry>
+    <entry name="NowPlayingFanart">0</entry>
+    <entry name="clockBasicHome">1</entry>
+    <entry name="clockHome">1</entry>
+    <entry name="clockElsewhere">1</entry>
+    <entry name="recordingsMultiseat">0</entry>
+    <entry name="fanartTVSeries">0</entry>
+    <entry name="fanartMovingPictures">0</entry>
+    <entry name="recentlyAddedSeries">0</entry>
+    <entry name="recentlyFanart">1</entry>
+    <entry name="menuItemHyperlink7">34</entry>
+    <entry name="recentlyAddedMovies">0</entry>
+    <entry name="recentlyMoviesFanart">1</entry>
+    <entry name="MovingPicturesListview_large">0</entry>
+    <entry name="EnableBackgroundImage">0</entry>
+    <entry name="recentlyAddedRecordings">0</entry>
+    <entry name="recentlyAddedMusic">0</entry>
+    <entry name="Enable_iFX">0</entry>
+    <entry name="fanartMusic">0</entry>
+    <entry name="EnableBackgroundImagePlugins">0</entry>
+    <entry name="menuItemName0">Live TV</entry>
+    <entry name="menuItemBgImage0">tv_default.jpg</entry>
+    <entry name="menuItemName1">Series</entry>
+    <entry name="menuItemBgImage1">series_default.jpg</entry>
+    <entry name="menuItemName2">Movies</entry>
+    <entry name="menuItemBgImage2">movies_default.jpg</entry>
+    <entry name="menuItemName3">Music</entry>
+    <entry name="menuItemBgImage3">music_default.jpg</entry>
+    <entry name="menuItemName4">Settings</entry>
+    <entry name="menuItemBgImage4">settings_default.jpg</entry>
+    <entry name="menuItemName5">Pictures</entry>
+    <entry name="menuItemBgImage5">pictures_default.jpg</entry>
+    <entry name="menuItemName6">Weather</entry>
+    <entry name="menuItemBgImage6">weather_default.jpg</entry>
+    <entry name="menuItemName7">Plugins</entry>
+    <entry name="menuItemBgImage7">plugins_default.jpg</entry>
+  </section>
+</profile>
