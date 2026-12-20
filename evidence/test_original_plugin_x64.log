@@ -1,0 +1,12 @@
+SHOT C:\OpenCode\Maya\evidence\x64-Maya-Skin_default.png 475480 rc 0
+SKIN [2026-12-20 22:17:59,425] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Maya using theme Skin default
+ERRORS 3 MISSING 6 LOG_LINES 1269
+ERR [2026-12-20 22:18:01,969] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+ERR [2026-12-20 22:18:06,116] [Error  ] [MPMain   ] [ERROR] - PluginManager: 'Maya BasicHome plugin, Version=0.7.570.0, Culture=neutral, PublicKeyToken=null' is tagged as incompatible with the current Med
+ERR [2026-12-20 22:18:08,936] [Log    ] [MPMain   ] [ERROR] - Exception: System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+MISS [2026-12-20 22:18:02,618] [Log    ] [17       ] [INFO ] - GUIWindowManager: Could not find window 9811
+MISS [2026-12-20 22:18:07,757] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 22:18:07,800] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 22:18:08,933] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2021
+MISS [2026-12-20 22:18:09,264] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 22:19:00,014] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950

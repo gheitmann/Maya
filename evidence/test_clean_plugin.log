@@ -1,0 +1,8 @@
+SHOT C:\OpenCode\Maya\evidence\x64-Maya-Skin_default.png 472237 rc 0
+SKIN [2026-12-20 22:48:54,187] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Maya using theme Skin default
+ERRORS 1 MISSING 4 LOG_LINES 1343
+ERR [2026-12-20 22:48:56,531] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+MISS [2026-12-20 22:48:57,166] [Log    ] [17       ] [INFO ] - GUIWindowManager: Could not find window 9811
+MISS [2026-12-20 22:49:01,881] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 22:49:01,915] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 22:49:03,162] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012

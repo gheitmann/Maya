@@ -83,7 +83,7 @@
 
 		<control>
 			<description>Notify</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>5</id>
 			<label>1040</label>
 			<textcolor>White</textcolor>

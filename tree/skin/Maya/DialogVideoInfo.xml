@@ -46,7 +46,7 @@
 
 	<control>
 		<description>Plot</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>3</id>
 		<posX>524</posX>
 		<posY>238</posY>
@@ -60,7 +60,7 @@
 
 	<control>
 		<description>Cast</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>4</id>
 		<posX>524</posX>
 		<posY>289</posY>
@@ -88,7 +88,7 @@
 
 	<control>
 		<description>Watched</description>
-		<type>togglebutton</type>
+		<type>button</type>
 		<id>6</id>
 		<posX>524</posX>
 		<posY>391</posY>

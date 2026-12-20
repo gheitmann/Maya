@@ -185,7 +185,7 @@
 
 		<control>
 			<description>TV On/Off button</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>8</id>
 			<label>707</label>
 			<AltTextureFocus>listcontrol_item_selected_small_toggleoff.png</AltTextureFocus>

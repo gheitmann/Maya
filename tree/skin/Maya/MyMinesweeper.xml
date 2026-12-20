@@ -5479,7 +5479,7 @@
             <control>
                 <id>5</id>
                 <description>Sounds</description>
-                <type>togglebutton</type>
+                <type>button</type>
                 <onleft>5</onleft>
                 <onright>531</onright>
                 <onup>4</onup>

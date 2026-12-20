@@ -47,7 +47,7 @@
 
 		<control>
 				<description>Sounds</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>4</id>
 				<label>19004</label>
 				<onup>2</onup>

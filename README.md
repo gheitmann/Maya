@@ -8,9 +8,9 @@ custom MayaType fonts, weather media, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Maya-1.0.1.0-MP139.mpe1`, 67,934,140 bytes, 1,598 files |
+| Package | `Maya-1.0.1.1-MP139.mpe1`, 67,933,697 bytes, 1,598 files |
 | Extension GUID | `9f1e9fd5-bab9-4827-b8cc-4fc4cf0f25fe` |
-| SHA-256 | `32ac1e2fdcf6dbf329b67acc096fde158ff663c73d768cc1d5264ff14bb5a8de` |
+| SHA-256 | `2c1876bfb355313f98ebe9f240d4ffee49c6d29c30b0a2565497d7b2935bf016` |
 | Static audit | 308 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 92 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Maya using theme Skin default`; real skin loaded (`Skin Folder ...\data\skin\Maya`); Maya BasicHome plugin logs `Skin found`; Basic Home renders dynamic config menu around selected Live TV (Weather, Plugins, Live TV, Series, Movies), clock/date; original gamepad/remote action handling active |
 
@@ -34,9 +34,12 @@ custom MayaType fonts, weather media, logos and plugin window skins.
   files, MayaSkin.xml, base DLLs) are omitted; original skin files, custom
   files and fonts are kept.
 
+- Legacy `<type>togglebutton</type>` controls mapped to `<type>button</type>`
+  (unknown control in 1.39).
+
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Maya-1.0.0.999-MP139.mpe1`, then select **Maya** in the skin settings.
+`Maya-1.0.1.1-MP139.mpe1`, then select **Maya** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

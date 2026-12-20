@@ -8,7 +8,7 @@
         <control>
             <id>100</id>
             <description>1 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>500</posX>
             <posY>395</posY>
             <width>23</width>
@@ -21,7 +21,7 @@
         <control>
             <id>101</id>
             <description>2 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>538</posX>
             <posY>395</posY>
             <width>23</width>
@@ -34,7 +34,7 @@
         <control>
             <id>102</id>
             <description>3 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>576</posX>
             <posY>395</posY>
             <width>23</width>
@@ -47,7 +47,7 @@
         <control>
             <id>103</id>
             <description>4 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>614</posX>
             <posY>395</posY>
             <width>23</width>
@@ -60,7 +60,7 @@
         <control>
             <id>104</id>
             <description>5 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>652</posX>
             <posY>395</posY>
             <width>23</width>
@@ -73,7 +73,7 @@
         <control>
             <id>105</id>
             <description>6 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>690</posX>
             <posY>395</posY>
             <width>23</width>
@@ -86,7 +86,7 @@
         <control>
             <id>106</id>
             <description>7 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>728</posX>
             <posY>395</posY>
             <width>23</width>
@@ -99,7 +99,7 @@
         <control>
             <id>107</id>
             <description>8 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>766</posX>
             <posY>395</posY>
             <width>23</width>
@@ -112,7 +112,7 @@
         <control>
             <id>108</id>
             <description>9 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>804</posX>
             <posY>395</posY>
             <width>23</width>
@@ -125,7 +125,7 @@
         <control>
             <id>109</id>
             <description>10 Star</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <posX>842</posX>
             <posY>395</posY>
             <width>23</width>

@@ -1,0 +1,14 @@
+SHOT C:\OpenCode\Maya\evidence\x86-Maya-Skin_default.png 459603 rc 0
+SKIN [2026-12-20 22:29:42,402] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Maya using theme Skin default
+ERRORS 14 MISSING 3 LOG_LINES 1416
+ERR [2026-12-20 22:29:43,245] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 22:29:43,260] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 22:29:43,261] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 22:29:43,278] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 22:29:43,294] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 22:29:43,295] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 22:29:43,297] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 22:29:43,298] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+MISS [2026-12-20 22:29:51,543] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 22:30:00,020] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 22:31:00,005] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950

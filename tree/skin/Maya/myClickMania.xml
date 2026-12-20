@@ -157,7 +157,7 @@
             <control>
                 <id>4</id>
                 <description>Sounds</description>
-                <type>togglebutton</type>
+                <type>button</type>
                 <onright>10</onright>
                 <onup>8</onup>
                 <ondown>6</ondown>
@@ -167,7 +167,7 @@
             <control>
                 <id>6</id>
                 <description>Keyboard</description>
-                <type>togglebutton</type>
+                <type>button</type>
                 <onright>10</onright>
                 <onup>4</onup>
                 <ondown>2</ondown>

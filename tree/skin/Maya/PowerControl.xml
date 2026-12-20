@@ -85,7 +85,7 @@
             <control>
                 <id>3</id>
                 <description>Action Scheduler</description>
-                <type>togglebutton</type>
+                <type>button</type>
                 <onup>2</onup>
                 <ondown>4</ondown>
                 <font>font11</font>
@@ -95,7 +95,7 @@
             <control>
                 <id>4</id>
                 <description>Alive Check Scheduler</description>
-                <type>togglebutton</type>
+                <type>button</type>
                 <onup>3</onup>
                 <ondown>2</ondown>
                 <font>font11</font>
