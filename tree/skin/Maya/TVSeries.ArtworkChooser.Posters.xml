@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<controls>
+		<!-- Selected Poster Image -->
+  	<control>
+  		<description>Poster shadow</description>
+  		<type>image</type>
+  		<id>1</id>
+  		<posX>75</posX>
+  		<posY>246</posY>
+  		<width>305</width>
+  		<height>436</height>
+  		<texture>list_poster_shadow.png</texture>
+  		<visible>facadeview.list+Control.IsVisible(50)</visible>
+  		<animation effect="fade" time="250">WindowOpen</animation>
+  		<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+  	<control>
+  		<description>Poster</description>
+  		<type>image</type>
+  		<id>1</id>
+  		<posX>88</posX>
+  		<posY>256</posY>
+  		<width>270</width>
+  		<height>400</height>
+  		<texture>#selectedthumb</texture>
+  		<visible>facadeview.list+Control.IsVisible(50)</visible>
+  		<animation effect="fade" time="250">WindowOpen</animation>
+  		<animation effect="fade" time="250">WindowClose</animation>
+  	</control>
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control>
+			  <type>facadeview</type>
+				<id>50</id>
+				<control>
+					<description>listcontrol</description>
+					<type>listcontrol</type>
+					<id>50</id>
+					<onleft>2</onleft>
+					<onright>50</onright>
+					<scrollOffset>1</scrollOffset>
+					<posX>530</posX>
+					<posY>235</posY>
+					<width>792</width>
+					<height>498</height>
+					<textXOff>36</textXOff>
+					<textXOff2>775</textXOff2>
+					<IconXOff>18</IconXOff>
+					<IconYOff>0</IconYOff>
+					<itemWidth>23</itemWidth>
+					<itemHeight>34</itemHeight>
+					<textureFocus>listcontrol_item_selected_wide.png</textureFocus>
+					<textureNoFocus>-</textureNoFocus>
+					<dimColor>ffffffff</dimColor>
+					<spinPosX>1301</spinPosX>
+					<spinPosY>711</spinPosY>
+					<texturebg>osd_progress_bg_list.png</texturebg>
+					<lefttexture>osd_progress_mid_lists_cap.png</lefttexture>
+					<midtexture>osd_progress_mid_guide.png</midtexture>
+					<righttexture>osd_progress_mid_lists_cap.png</righttexture>
+					<ProgressBarWidth>1035</ProgressBarWidth>
+					<ProgressBarHeight>3</ProgressBarHeight>
+					<ProgressBarXOffset>75</ProgressBarXOffset>
+					<ProgressBarYOffset>48</ProgressBarYOffset>
+					<SelectedProgressOnly>No</SelectedProgressOnly>	
+				</control>
+				<control>
+					<description>Filmstrip view</description>
+					<type>filmstrip</type>
+					<dimColor>90ffffff</dimColor>
+					<id>50</id>
+					<scrollOffset>3</scrollOffset>
+					<folderPrefix></folderPrefix>
+					<folderSuffix></folderSuffix>
+					<posX>92</posX>
+					<posY>423</posY>
+					<width>1209</width>
+					<height>242</height>
+					<onup>2</onup>
+					<ondown>2</ondown>
+					<onleft>50</onleft>
+					<onright>50</onright>
+					<thumbWidth>164</thumbWidth>
+					<thumbHeight>233</thumbHeight>
+					<thumbPosX>0</thumbPosX>
+					<thumbPosY>0</thumbPosY>
+					<itemWidth>171</itemWidth>
+					<itemHeight>233</itemHeight>
+					<textureWidth>164</textureWidth>
+					<textureHeight>233</textureHeight>
+					<textYOff>-2000</textYOff>
+					<imageFolderFocus>-</imageFolderFocus>
+					<frame>-</frame>
+					<frameFocus>-</frameFocus>
+					<background>-</background>
+					<thumbs flipY="true" diffuse="Thumb_Mask_test.png" mask="filmstrip_mask.png"></thumbs>
+					<showFrame>yes</showFrame>
+					<showFolder>no</showFolder>
+					<showBackGround>no</showBackGround>
+					<showInfoImage>no</showInfoImage>
+					<scrollbarBackground>scrollbar_bg_hor.png</scrollbarBackground>
+					<scrollbarLeft>scrollbar_left_hor.png</scrollbarLeft>
+					<scrollbarRight>scrollbar_right_hor.png</scrollbarRight>
+					<scrollbarWidth>510</scrollbarWidth>
+					<scrollbarHeight>6</scrollbarHeight>
+					<scrollbarYOff>375</scrollbarYOff>
+					<thumbAnimation effect="zoom" acceleration="-2" start="100,100" reversible="false" end="120,120" center="0,880" time="200">focus</thumbAnimation>
+					<thumbAnimation effect="zoom" start="120,120" reversible="false" end="100,100" center="0,880" time="100">unfocus</thumbAnimation>
+				</control>      		
+				<control>
+					<description>Thumbnail Panel</description>
+					<type>thumbnailpanel</type>
+					<id>50</id>
+					<posX>90</posX>
+					<posY>243</posY>
+					<width>1209</width>
+					<height>498</height>
+					<folderPrefix></folderPrefix>
+					<folderSuffix></folderSuffix>
+					<onleft>2</onleft>
+					<onright>2</onright>
+					<itemWidth>98</itemWidth>
+					<itemHeight>139</itemHeight>
+					<textureWidth>98</textureWidth>
+					<textureHeight>139</textureHeight>
+					<thumbWidth>98</thumbWidth>
+					<thumbHeight>139</thumbHeight>
+					<thumbPosX>0</thumbPosX>
+					<thumbPosY>0</thumbPosY>
+					<itemWidthBig>208</itemWidthBig>
+					<itemHeightBig>296</itemHeightBig>
+					<thumbWidthBig>208</thumbWidthBig>
+					<thumbHeightBig>296</thumbHeightBig>
+					<textureWidthBig>208</textureWidthBig>
+					<textureHeightBig>296</textureHeightBig>
+					<thumbPosXBig>0</thumbPosXBig>
+					<thumbPosYBig>0</thumbPosYBig>
+					<zoomXPixels>20</zoomXPixels>
+					<zoomYPixels>30</zoomYPixels>
+					<hideUnfocusTexture>no</hideUnfocusTexture>
+					<keepaspectratio>no</keepaspectratio>
+					<renderFocusText>no</renderFocusText>
+					<renderUnfocusText>no</renderUnfocusText>
+					<frameNoFocus>-</frameNoFocus>
+					<frameFocus>video_thumb_focus.png</frameFocus>
+					<textureMask>video_thumb_mask.png</textureMask>
+					<shadowAngle>90</shadowAngle>
+					<shadowDistance>50</shadowDistance>
+					<thumbZoom>no</thumbZoom>
+					<spinPosX>1301</spinPosX>
+					<spinPosY>711</spinPosY>
+				</control>
+			</control>
+		</control>
+	</controls>
+</window>

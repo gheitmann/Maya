@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+  <id>4756</id>
+  <defaultcontrol>47561</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <define>#header.label:Translator</define>
+  <define>#header.image:myTranslator.png</define>
+  <define>#header.hover:myTranslator.png</define>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Background.png</texture>
+      <width>911</width>
+      <height>512</height>
+    </control>
+    
+    <control>
+      <type>image</type>
+      <id>1</id>
+      <posX>28</posX>
+      <posY>11</posY>
+      <width>50</width>
+      <height>50</height>
+      <texture>#header.image</texture>
+    </control>
+    
+    <control>
+      <type>label</type>
+      <id>1</id>      
+      <posX>107</posX>
+      <posY>21</posY>
+      <width>583</width>
+      <label>#header.label</label>
+      <font>font14</font>
+      <textcolor>White</textcolor>
+    </control>
+    
+    <import>common.time.xml</import>
+
+    <control>
+      <description>Lookup Word Button</description>
+      <type>button</type>
+      <id>47561</id>      
+      <label>Translate</label>
+      <align>center</align>
+      <width>213</width>
+      <posX>85</posX>
+      <posY>78</posY>
+    </control>
+    
+    <control>
+      <description>Word Label</description>
+      <type>fadelabel</type>
+      <id>47562</id>
+      <width>213</width>
+      <posX>96</posX>
+      <posY>117</posY>
+    </control>
+    
+    <control>
+      <description>Word Label</description>
+      <type>label</type>
+      <label>with</label>
+      <align>right</align>
+      <width>50</width>
+      <posX>78</posX>
+      <posY>153</posY>
+    </control>
+    
+    <control>
+      <type>selectbutton</type>          
+      <description>provider button</description>
+      <id>47565</id>
+      <width>213</width>
+      <posX>85</posX>
+      <posY>149</posY>
+    </control>  
+    
+    <control>
+      <description>Word Label</description>
+      <type>label</type>
+      <label>from</label>
+      <align>right</align>
+      <width>50</width>
+      <posX>78</posX>
+      <posY>188</posY>
+    </control> 
+    
+    <control>
+      <type>selectbutton</type>          
+      <description>source language button</description>
+      <id>47563</id>
+      <width>213</width>
+      <posX>85</posX>
+      <posY>185</posY>
+    </control>   
+    
+    <control>
+      <description>Word Label</description>
+      <type>label</type>
+      <label>to</label>
+      <align>right</align>
+      <width>50</width>
+      <posX>78</posX>
+      <posY>224</posY>
+    </control> 
+    
+    <control>
+      <type>selectbutton</type>          
+      <description>target language button</description>
+      <id>47564</id>
+      <width>213</width>
+      <posX>85</posX>
+      <posY>220</posY>
+    </control>      
+
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="150" start="0,-300">WindowOpen</animation>
+      <animation effect="slide" time="250" end="800,0">WindowClose</animation>
+      <control>
+        <description>composite control consisting of only a list control</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+          <description>listcontrol</description>
+          <type>listcontrol</type>
+          <id>50</id>
+          <textXOff>-20</textXOff>          
+          <font>font11</font>          
+        </control>        
+      </control>
+    </control>
+
+  </controls>
+</window>  
