@@ -320,5 +320,20 @@
 	</control>
 		
 	<import>common.overlay.xml</import>
+  <control>
+  <description>Feed label</description>
+  <type>fadelabel</type>
+  <id>4711</id>
+  <posX>733</posX>
+  <posY>142</posY>
+  <width>356</width>
+  <height>68</height>
+  <font>TitanLight14</font>
+  <label></label>
+  <visible>yes</visible>
+  <align>center</align>
+  <animation effect="fade" time="250">Visible</animation>
+  <animation effect="fade" time="0">Hidden</animation>
+  </control>
 </controls>
 </window>
