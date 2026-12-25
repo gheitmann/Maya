@@ -132,3 +132,9 @@ Package 1.0.2.10 rebuilt with the replaced layout member(s); bytes otherwise ide
 PowerControl.xml now carries the PowerControl 1.0.3 layout; they are the plugin projects' existing 1.39 per-skin layouts, the legacy layouts belonged to the discontinued upstream VolumeControl/PowerControl/ScreenControl/BingImage plugins (old window ids 7971/7983/7975/7974); the 1.39 plugin projects generated per-skin layouts for all maintained skins, the same layouts the other skins already carry. 
 
 Package 1.0.2.11 rebuilt with the replaced layout member(s); bytes otherwise identical to the previous package. P4 sweep after standalone install in both portable clients: VolumeControl (3362), PowerControl (3361), ScreenControl (3359), BingImage (3356) and MailTip (7970) windows open on the 8 rebuilt skins x64 and x86, 0 missing controls, 0 log errors, 0 skin errors (logs/sweep-ui133-x64.log, logs/sweep-ui133-x86.log, logs/sweep-ui133-amped-mailtip-x64.log).
+
+## WebBrowser layout compatibility (1.0.2.12)
+
+WebBrowser.xml now carries the invisible compatibility stub buttons the WebBrowser plugin (window 16002, shipped by the Avalon and Mustayaluca packages) binds via [SkinControl]: 2 btnBack, 3 btnForward, 4 btnRefresh, 5 btnStop, 6 btnHome, 8 btnUrl (type button, 1x1 at -10,-10, visible no); the placeholder layout only had a background image. no design changes; the complete WebBrowser layout other maintained skins carry uses the same six button controls.
+
+Package 1.0.2.12 rebuilt with the replaced layout member (`WebBrowser.xml`); bytes otherwise identical to the previous package. P4 sweep after standalone install into both portable clients: WebBrowser window 16002 opens on all 3 skins x64 and x86, 0 missing controls, 0 skin errors (logs/sweep-webbrowser-x64.log, logs/sweep-webbrowser-x86.log).

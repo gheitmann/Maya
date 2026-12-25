@@ -13,5 +13,71 @@
       <height>768</height>
       <texture>background.png</texture>
     </control>
+    <control>
+      <description>compatibility stub: btnBack</description>
+      <type>button</type>
+      <id>2</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
+    <control>
+      <description>compatibility stub: btnForward</description>
+      <type>button</type>
+      <id>3</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
+    <control>
+      <description>compatibility stub: btnRefresh</description>
+      <type>button</type>
+      <id>4</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
+    <control>
+      <description>compatibility stub: btnStop</description>
+      <type>button</type>
+      <id>5</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
+    <control>
+      <description>compatibility stub: btnHome</description>
+      <type>button</type>
+      <id>6</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
+    <control>
+      <description>compatibility stub: btnUrl</description>
+      <type>button</type>
+      <id>8</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
   </controls>
 </window>
