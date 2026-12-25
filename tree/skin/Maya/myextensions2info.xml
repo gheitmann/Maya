@@ -339,5 +339,16 @@
             <animation delay="100" effect="Slide" end="-60,0" start="0,0" time="400" tween="Quadratic">WindowClose</animation>
         </control>
         <import>common.overlay.xml</import>
+    <control>
+      <description>compatibility stub: btnScreenShots</description>
+      <type>button</type>
+      <id>9</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
     </controls>
 </window>

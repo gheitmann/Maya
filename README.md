@@ -8,7 +8,7 @@ custom MayaType fonts, weather media, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Maya-1.0.2.5-MP139.mpe1`, 81,247,966 bytes, 2,093 files |
+| Package | `Maya-1.0.2.6-MP139.mpe1`, 81,247,966 bytes, 2,093 files |
 | Extension GUID | `9f1e9fd5-bab9-4827-b8cc-4fc4cf0f25fe` |
 | SHA-256 | `a1de2316750000a3a1630b710b177f52271882afae201b5ca2f1d5b525fbedd8` |
 | Static audit | 308 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 92 unresolved texture names are plugin/logo assets |
@@ -66,6 +66,7 @@ custom MayaType fonts, weather media, logos and plugin window skins.
   clients: MyEmulators window 50910 opens on x64 and x86, 0 missing controls,
   0 skin errors. Open conflicts now 6: WebBrowser via Avalon/Mustayaluca,
   MPEIPlugin, MyPrograms, PowerControl, ShowTimes, WorldClock.
+- 1.0.2.6: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 - 1.0.2.5: `myprograms.xml` adapted to the 1.39 MyPrograms layout contract: View-As is a menubutton (control 2), Switch View moves to the views menubutton (control 5), Refresh becomes control 4, the window imports the skin's own `common.facade.pictures.xml` facade (control 50, the window had no facade) and carries the invisible sort button stub (control 3). MyPrograms no longer logs missing control ids, button type conversion errors or the page load exception for Maya. P4 sweep after standalone install into both portable clients: MyPrograms window 3 opens on x64 and x86, 0 missing controls, 0 log errors, 0 skin errors.
 - Standalone install removes 18 baseline files no skin package provides:
   8 MyTorrents universal media files (plugin-local), `SkinInfo.xml` /
@@ -98,6 +99,6 @@ custom MayaType fonts, weather media, logos and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Maya-1.0.2.5-MP139.mpe1`, then select **Maya** in the skin settings.
+`Maya-1.0.2.6-MP139.mpe1`, then select **Maya** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
