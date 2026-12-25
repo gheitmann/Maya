@@ -8,9 +8,9 @@ custom MayaType fonts, weather media, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Maya-1.0.2.0-MP139.mpe1`, 81,247,220 bytes, 2,093 files |
+| Package | `Maya-1.0.2.1-MP139.mpe1`, 81,247,227 bytes, 2,093 files |
 | Extension GUID | `9f1e9fd5-bab9-4827-b8cc-4fc4cf0f25fe` |
-| SHA-256 | `dce0338952b5a00c92c781d1131fc04384fdd32ab25a5126c9752ca945db1535` |
+| SHA-256 | `05a0c14af1abce82486e3af0f6bda23f7e389361d71187d1d88163bfe75d483a` |
 | Static audit | 308 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 92 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Maya using theme Skin default`; real skin loaded (`Skin Folder ...\data\skin\Maya`); Maya BasicHome plugin logs `Skin found`; Basic Home renders dynamic config menu around selected Live TV (Weather, Plugins, Live TV, Series, Movies), clock/date; original gamepad/remote action handling active |
 
@@ -34,9 +34,14 @@ custom MayaType fonts, weather media, logos and plugin window skins.
   13,16-20`), MP-TVSeries (`TVSeries.xml:10,526`), MPEIPlugin
   (`myextensions2.xml:9-11`), MyEmulators (`myEmulators.xml:9`), MyPrograms
   (`myprograms.xml:5,50`), PowerControl (`PowerControl.xml:5`), ShowTimes
-  (`ShowTimesGUI.xml:4,51-53,55,56`), SubCentral (`SubCentral.xml:226`),
-  WorldClock (`WorldClock.xml:4-6`). Those plugin packages keep their own
-  layouts until the Maya layouts define the controls.
+  (`ShowTimesGUI.xml:4,51-53,55,56`), WorldClock (`WorldClock.xml:4-6`).
+  Those plugin packages keep their own layouts until the Maya layouts define
+  the controls.
+- 1.0.2.1: `SubCentral.ModifySearch.xml` now defines the absolute numbering
+  checkmark (control 226) that SubCentral 1.2.x expects; the control and its
+  navigation (Episode button -> 226 -> Clear files) come from the SubCentral
+  Maya layout shipped in the plugin package. SubCentral no longer logs a
+  missing control id for Maya, so the plugin package can drop its own layouts.
 - Standalone install removes 18 baseline files no skin package provides:
   8 MyTorrents universal media files (plugin-local), `SkinInfo.xml` /
   `MySkinInfo.xml` (Xtreme) and the 8 `MyTorrents-Maya-original-screens/`
@@ -68,6 +73,6 @@ custom MayaType fonts, weather media, logos and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Maya-1.0.2.0-MP139.mpe1`, then select **Maya** in the skin settings.
+`Maya-1.0.2.1-MP139.mpe1`, then select **Maya** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

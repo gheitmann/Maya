@@ -232,7 +232,7 @@
             <description>Episode Button</description>
             <type>button</type>
             <onleft>221</onleft>
-            <onright>221</onright>
+            <onright>226</onright>
             <onup>224</onup>
             <ondown>214</ondown>
             <visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
@@ -250,6 +250,26 @@
             <scrollWrapString/>
         </control>
         <control>
+            <id>226</id>
+            <description>Absolute Numbering Button</description>
+            <type>checkmark</type>
+            <label>#SubCentral.Translation.AbsoluteNumbering.Label</label>
+            <font>font12</font>
+            <textcolor>ffffffff</textcolor>
+            <shadow>no</shadow>
+            <disabledcolor>ffa9d0f7</disabledcolor>
+            <MarkWidth>28</MarkWidth>
+            <MarkHeight>28</MarkHeight>
+            <onup>224</onup>
+            <ondown>214</ondown>
+            <onleft>225</onleft>
+            <onright>214</onright>
+            <visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
+            <posX>736</posX>
+            <posY>388</posY>
+            <animation effect="Fade" time="250">VisibleChange</animation>
+        </control>
+        <control>
             <id>0</id>
             <type>label</type>
             <visible>Control.IsVisible(103)</visible>
@@ -264,7 +284,7 @@
             <id>214</id>
             <description>Clear Files Button</description>
             <type>button</type>
-            <onleft>225</onleft>
+            <onleft>226</onleft>
             <onright>214</onright>
             <onup>225</onup>
             <ondown>211</ondown>
