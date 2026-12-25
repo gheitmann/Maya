@@ -8,9 +8,9 @@ custom MayaType fonts, weather media, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Maya-1.0.2.3-MP139.mpe1`, 81,247,741 bytes, 2,093 files |
+| Package | `Maya-1.0.2.4-MP139.mpe1`, 81,247,846 bytes, 2,093 files |
 | Extension GUID | `9f1e9fd5-bab9-4827-b8cc-4fc4cf0f25fe` |
-| SHA-256 | `8dec8a2976bab473a7666a370bc59888287326cf89e673a18860a7dfb292dd52` |
+| SHA-256 | `a5e5dc5de18ec1875090eb8701a06909bcb70dd36f78daae211480b68742d2f7` |
 | Static audit | 308 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 92 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Maya using theme Skin default`; real skin loaded (`Skin Folder ...\data\skin\Maya`); Maya BasicHome plugin logs `Skin found`; Basic Home renders dynamic config menu around selected Live TV (Weather, Plugins, Live TV, Series, Movies), clock/date; original gamepad/remote action handling active |
 
@@ -60,6 +60,12 @@ custom MayaType fonts, weather media, logos and plugin window skins.
   controls, 0 skin errors. Open conflicts now 7: WebBrowser via
   Avalon/Mustayaluca, MPEIPlugin, MyEmulators, MyPrograms, PowerControl,
   ShowTimes, WorldClock.
+- 1.0.2.4: `myEmulators.xml` carries the invisible MyEmulators compatibility stub
+  control 9 (`headerText`) from the plugin layout; MyEmulators no longer logs a
+  missing control id. P4 sweep after standalone install into both portable
+  clients: MyEmulators window 50910 opens on x64 and x86, 0 missing controls,
+  0 skin errors. Open conflicts now 6: WebBrowser via Avalon/Mustayaluca,
+  MPEIPlugin, MyPrograms, PowerControl, ShowTimes, WorldClock.
 - Standalone install removes 18 baseline files no skin package provides:
   8 MyTorrents universal media files (plugin-local), `SkinInfo.xml` /
   `MySkinInfo.xml` (Xtreme) and the 8 `MyTorrents-Maya-original-screens/`
@@ -91,6 +97,6 @@ custom MayaType fonts, weather media, logos and plugin window skins.
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Maya-1.0.2.3-MP139.mpe1`, then select **Maya** in the skin settings.
+`Maya-1.0.2.4-MP139.mpe1`, then select **Maya** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

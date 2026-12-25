@@ -405,5 +405,16 @@
 		<visible>facadeview.filmstrip+Control.HasFocus(50)</visible>
 	</control>
 	<import>common.overlay.xml</import>
+    <control>
+      <description>compatibility stub: headerText</description>
+      <type>label</type>
+      <id>9</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
 </controls>
 </window>
