@@ -639,7 +639,7 @@
             <control>
                 <id>5</id>
                 <description>Sounds</description>
-                <type>button</type>
+                <type>checkbutton</type>
                 <onleft>5</onleft>
                 <onright>301</onright>
                 <onup>4</onup>

@@ -161,7 +161,7 @@
             <control>
                 <id>901</id>
                 <description>hold 01</description>
-                <type>button</type>
+                <type>checkbutton</type>
                 <onleft>6</onleft>
                 <ondown>501</ondown>
                 <posX>565</posX>
@@ -180,7 +180,7 @@
             <control>
                 <id>902</id>
                 <description>hold 02</description>
-                <type>button</type>
+                <type>checkbutton</type>
                 <onleft>901</onleft>
                 <ondown>501</ondown>
                 <posX>715</posX>
@@ -199,7 +199,7 @@
             <control>
                 <id>903</id>
                 <description>hold 03</description>
-                <type>button</type>
+                <type>checkbutton</type>
                 <onleft>902</onleft>
                 <ondown>501</ondown>
                 <posX>865</posX>
@@ -218,7 +218,7 @@
             <control>
                 <id>904</id>
                 <description>hold 04</description>
-                <type>button</type>
+                <type>checkbutton</type>
                 <onleft>903</onleft>
                 <ondown>501</ondown>
                 <posX>1015</posX>
@@ -237,7 +237,7 @@
             <control>
                 <id>905</id>
                 <description>hold 05</description>
-                <type>button</type>
+                <type>checkbutton</type>
                 <onleft>904</onleft>
                 <onright>6</onright>
                 <ondown>501</ondown>
@@ -1329,7 +1329,7 @@
             <control>
                 <id>5</id>
                 <description>Sounds</description>
-                <type>button</type>
+                <type>checkbutton</type>
                 <onleft>5</onleft>
                 <onright>6</onright>
                 <onup>4</onup>

@@ -976,7 +976,7 @@
             <control>
                 <id>5</id>
                 <description>Sounds</description>
-                <type>button</type>
+                <type>checkbutton</type>
                 <onleft>5</onleft>
                 <onright>3</onright>
                 <onup>14</onup>

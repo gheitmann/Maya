@@ -101,7 +101,7 @@
 
     <control>
       <description>Pause Queue</description>
-      <type>button</type>
+      <type>checkbutton</type>
       <id>6</id>
       <posX>60</posX>
       <posY>420</posY>
