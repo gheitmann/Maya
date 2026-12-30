@@ -127,7 +127,7 @@
     <control>
       <description>Paused</description>
       <type>label</type>
-      <id>7</id>
+      <id>0</id>
       <posX>137</posX>
       <posY>470</posY>
       <label>#Paused</label>

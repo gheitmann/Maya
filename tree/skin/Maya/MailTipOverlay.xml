@@ -17,7 +17,7 @@
     <control>
       <description>subject</description>
       <type>fadelabel</type>
-      <id>10</id>
+      <id>0</id>
       <posX>57</posX>
       <posY>36</posY>
       <width>1181</width>
