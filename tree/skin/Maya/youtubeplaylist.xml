@@ -27,7 +27,7 @@
         </control>
 
         <control>
-            <id>0</id>
+            <id>50</id>
             <type>label</type>
             <visible>facadeview.smallicons | facadeview.largeicons</visible>
             <posX>433</posX>

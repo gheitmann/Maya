@@ -29,7 +29,7 @@
 	<control>
 		<description>BG Filmstrip</description>
 		<type>image</type>
-		<id>0</id>
+		<id>50</id>
 		<width>1366</width>
 		<height>768</height>
 		<texture>background_filmstrip.png</texture>

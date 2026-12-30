@@ -60,7 +60,7 @@ multiple view modes.
 	<control>
 		<description>BG</description>
 		<type>image</type>
-		<id>0</id>
+		<id>50</id>
 		<width>1366</width>
 		<height>768</height>
 		<visible>Control.IsVisible(50) + !string.contains(#maya.fanart.MovingPictures,yes)</visible>

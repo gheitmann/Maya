@@ -21,7 +21,7 @@
 		<control>
 			<description>Fanart Background</description>
 			<type>image</type>
-			<id>0</id>
+			<id>10010</id>
 			<posX>0</posX>
 			<posY>0</posY>
 			<width>1366</width>
