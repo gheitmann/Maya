@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window>
   <id>4759</id>
-  <defaultcontrol>213</defaultcontrol>
+  <defaultcontrol>218</defaultcontrol>
   <allowoverlay>no</allowoverlay>
   <define>#percentage:#percentage</define>
   <define>#currentplaytime:#currentplaytime</define>
