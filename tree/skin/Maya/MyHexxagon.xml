@@ -66,7 +66,7 @@
             <animation effect="Fade" time="250">WindowOpen</animation>
             <animation effect="Fade" time="250">WindowClose</animation>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <description>Round</description>
                 <type>label</type>
                 <posX>72</posX>
@@ -75,7 +75,7 @@
                 <label>#Round</label>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <description>Player: / GameOver</description>
                 <type>label</type>
                 <posX>72</posX>

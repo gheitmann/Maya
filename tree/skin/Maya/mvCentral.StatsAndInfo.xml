@@ -64,7 +64,7 @@
 
       <height>40</height>
 
-      <texture>icon_music.png</texture>
+      
 
       <animation effect="fade" time="250">WindowOpen</animation>
 
@@ -86,7 +86,7 @@
 
       <align>center</align>
 
-      <font>fontB12</font>
+      <font>font12</font>
 
       <textcolor>black</textcolor>
 
@@ -110,7 +110,7 @@
 
       <posY>640</posY>
 
-      <font>TitanLight12</font>
+      <font>font12</font>
 
       <textcolor>black</textcolor>
 
@@ -154,7 +154,7 @@
 
       <description>mvCentral Hierarchy</description>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>102</posX>
 
@@ -162,7 +162,7 @@
 
       <width>608</width>
 
-      <font>fontB20</font>
+      <font>font18</font>
 
       <textcolor>ffffff</textcolor>
 
@@ -180,7 +180,7 @@
 
       <type>image</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>427</posX>
 
@@ -190,7 +190,7 @@
 
       <height>1</height>
 
-      <texture>hiddenmenu_separator.png</texture>
+      texturehiddenmenu_separator.pnghiddenmenu_separator.png
 
       <animation effect="fade" time="50">visible</animation>
 
@@ -202,7 +202,7 @@
 
       <type>image</type>
 
-      <id>1</id>
+      <id>0</id>
 
       <posX>427</posX>
 
@@ -212,7 +212,7 @@
 
       <height>1</height>
 
-      <texture>hiddenmenu_separator.png</texture>
+      texturehiddenmenu_separator.pnghiddenmenu_separator.png
 
       <animation effect="fade" time="50">visible</animation>
 
@@ -332,7 +332,7 @@
 
     <control>
 
-      <id>1</id>
+      <id>0</id>
 
       <description>Favorite Artist Static</description>
 
@@ -356,7 +356,7 @@
 
     <control>
 
-      <id>1</id>
+      <id>0</id>
 
       <description>Favorite Artist Static</description>
 
@@ -398,7 +398,7 @@
 
       <align>left</align>
 
-      <font>fontB16</font>
+      <font>font16</font>
 
       <textcolor>ff006698</textcolor>
 
@@ -424,7 +424,7 @@
 
       <width>569</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -448,7 +448,7 @@
 
       <width>569</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -472,7 +472,7 @@
 
       <width>569</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -496,7 +496,7 @@
 
       <posY>277</posY>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -520,7 +520,7 @@
 
       <width>569</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -544,7 +544,7 @@
 
       <width>569</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -568,7 +568,7 @@
 
       <width>569</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -592,7 +592,7 @@
 
       <width>569</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -616,7 +616,7 @@
 
       <width>569</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 
@@ -640,7 +640,7 @@
 
       <width>569</width>
 
-      <font>fontB11</font>
+      <font>font11</font>
 
       <label>-</label>
 

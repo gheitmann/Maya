@@ -115,7 +115,7 @@
     <control>
       <description>Paused</description>
       <type>label</type>
-      <id>6</id>
+      <id>0</id>
       <posX>130</posX>
       <posY>470</posY>
       <label>Paused:</label>
@@ -271,7 +271,7 @@
     <control>
       <description>Time Left</description>
       <type>label</type>
-      <id>19</id>
+      <id>0</id>
       <posX>137</posX>
       <posY>590</posY>
       <label>#TimeLeft</label>

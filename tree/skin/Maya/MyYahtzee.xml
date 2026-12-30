@@ -59,7 +59,7 @@
         </control>
 		
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>Player Nr</description>
             <type>label</type>
             <posX>72</posX>
@@ -70,7 +70,7 @@
             <animation effect="Fade" time="250">WindowOpen</animation>
         </control>
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>Try x of 3</description>
             <type>label</type>
             <posX>72</posX>
@@ -551,7 +551,7 @@
                 <posY>165</posY>
                 <width>3</width>
                 <height>560</height>
-                <texture>bg_button_vertical.png</texture>
+                texturebg_button_vertical.pngbg_button_vertical.png
             </control>
             <control>
                 <id>0</id>
@@ -560,7 +560,7 @@
                 <posY>165</posY>
                 <width>3</width>
                 <height>560</height>
-                <texture>bg_button_vertical.png</texture>
+                texturebg_button_vertical.pngbg_button_vertical.png
             </control>
             <control>
                 <id>0</id>
@@ -569,7 +569,7 @@
                 <posY>165</posY>
                 <width>3</width>
                 <height>560</height>
-                <texture>bg_button_vertical.png</texture>
+                texturebg_button_vertical.pngbg_button_vertical.png
             </control>
             <control>
                 <id>0</id>
@@ -578,7 +578,7 @@
                 <posY>165</posY>
                 <width>3</width>
                 <height>560</height>
-                <texture>bg_button_vertical.png</texture>
+                texturebg_button_vertical.pngbg_button_vertical.png
             </control>
             <control>
                 <id>601</id>

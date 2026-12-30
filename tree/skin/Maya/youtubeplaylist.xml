@@ -27,7 +27,7 @@
         </control>
 
         <control>
-            <id>1</id>
+            <id>0</id>
             <type>label</type>
             <visible>facadeview.smallicons | facadeview.largeicons</visible>
             <posX>433</posX>
@@ -45,7 +45,7 @@
 	<control>
 		<description>listcontrol background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>524</posX>
         <posY>153</posY>
 		<width>725</width>
@@ -59,7 +59,7 @@
 	<control>
 		<description>listcontrol background info</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>524</posX>
         <posY>678</posY>
 		<width>725</width>
@@ -101,7 +101,7 @@
 		<animation effect="zoom" start="100,100" end="200,200" center="683,384" time="200">Hidden</animation>
 		
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>512</posX>
 			<posY>64</posY>
@@ -114,7 +114,7 @@
 		<control>
 			<description>Heading text label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>567</posX>
 			<posY>110</posY>
 			<label>924</label>
@@ -305,7 +305,7 @@
         <import>common.facade.video.xml</import>
 
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>0</posX>
 		<posY>325</posY>
@@ -314,7 +314,7 @@
 	</control>
 	
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>624</posX>
 		<posY>0</posY>

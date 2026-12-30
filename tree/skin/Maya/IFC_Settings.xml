@@ -55,7 +55,7 @@
         </control>
 		
         <control>
-            <id>1</id>
+            <id>0</id>
             <type>fadelabel</type>
             <posX>504</posX>
             <posY>125</posY>
@@ -75,7 +75,7 @@
             <animation effect="Fade" time="250">WindowOpen</animation>
             <animation effect="Fade" time="250">WindowClose</animation>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>265</posY>
@@ -111,7 +111,7 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>303</posY>
@@ -147,7 +147,7 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>341</posY>
@@ -183,7 +183,7 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>379</posY>
@@ -219,7 +219,7 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>417</posY>
@@ -255,7 +255,7 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>455</posY>
@@ -291,7 +291,7 @@
                 <reverse>yes</reverse>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>image</type>
                 <posX>484</posX>
                 <posY>493</posY>

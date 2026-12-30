@@ -59,7 +59,7 @@
         </control>
 	
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>listcontrol background</description>
             <type>image</type>
             <visible>[facadeview.list + Control.IsVisible(50)] | !Control.IsVisible(50) + !Control.IsVisible(51)</visible>
@@ -189,7 +189,7 @@
 				<animation effect="fade" time="200">Hidden</animation>
 				<animation effect="zoom" start="100,100" end="200,200" center="683,384" time="200">Hidden</animation>
                 <control>
-                    <id>1</id>
+                    <id>0</id>
                     <type>image</type>
                     <visible>!Control.HasFocus(50)</visible>
                     <posX>512</posX>
@@ -199,7 +199,7 @@
                     <texture>menu_bg.png</texture>
                 </control>
                 <control>
-                    <id>1</id>
+                    <id>0</id>
                     <description>Heading text label</description>
                     <type>label</type>
                     <posX>567</posX>
@@ -329,7 +329,7 @@
             <label/>
         </control>
         <control>
-            <id>1</id>
+            <id>0</id>
             <type>image</type>
             <visible>Control.HasFocus(50)</visible>
             <posX>0</posX>

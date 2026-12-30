@@ -108,7 +108,7 @@
        <control>
         <description>TV background</description>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posX>515</posX>
         <posY>20</posY>
         <width>753</width>
@@ -137,7 +137,7 @@
     <control>
         <description>Playing Channel</description>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posX>-2000</posX>
         <posY>418</posY>
         <width>50</width>
@@ -149,7 +149,7 @@
       <control>
         <description>Progress background</description>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posX>2576</posX>
         <posY>480</posY>
         <width>622</width>
@@ -188,7 +188,7 @@
     <control>
       <description>Channel label</description>
       <type>label</type>
-      <id>13</id>
+      <id>0</id>
       <posX>-2000</posX>
       <posY>540</posY>
       <label>602</label>
@@ -198,7 +198,7 @@
      <control>
         <description>Play info label</description>
         <type>fadelabel</type>
-        <id>1</id>
+        <id>0</id>
         <width>266</width>
         <height>37</height>
         <posX>562</posX>

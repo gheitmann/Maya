@@ -138,7 +138,7 @@
 		<control>
 			<description>Highscore: label</description>
 			<type>label</type>
-			<id>205</id>
+			<id>0</id>
 			<posX>92</posX>
 			<posY>640</posY>
 			<label>19008</label>
@@ -147,7 +147,7 @@
 		<control>
 			<description>Highscore</description>
 			<type>label</type>
-			<id>206</id>
+			<id>0</id>
 			<posX>380</posX>
 			<posY>640</posY>
 			<width>288</width>

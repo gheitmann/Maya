@@ -15,7 +15,7 @@
         <posY>28</posY>
         <width>43</width>
 		<height>40</height>
-        <texture>icon_music.png</texture>
+        
         <visible>control.isvisible(50)</visible>
 	    <animation effect="fade" time="250">WindowOpen</animation>
 	    <animation effect="fade" time="250">WindowClose</animation>
@@ -33,7 +33,7 @@
 		<posY>248</posY>
 		<width>431</width>
 		<height>430</height>
-		<texture>list_poster_shadow_music.png</texture>
+		
 		<visible>[facadeview.list | facadeview.album]+Control.IsVisible(50)</visible>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>

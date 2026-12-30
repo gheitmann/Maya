@@ -52,7 +52,7 @@
 		<animation effect="fade" time="100">WindowClose</animation>
 		<description>list background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>200</posX>
         <posY>153</posY>
 		<width>281</width>
@@ -64,7 +64,7 @@
 		<animation effect="fade" time="100">WindowOpen</animation>
 		<animation effect="fade" time="100">WindowClose</animation>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>552</posX>
 		<posY>30</posY>
 		<width>500</width>
@@ -290,7 +290,7 @@
 	<control>
 		<description>TV background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>152</posY>
 		<width>547</width>
@@ -319,7 +319,7 @@
 	<control>
 		<description>Playing Channel</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>-2000</posX>
 		<posY>418</posY>
 		<width>50</width>
@@ -332,7 +332,7 @@
 	<control>
 		<description>Play info label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<width>750</width>
 		<height>37</height>
 		<posX>562</posX>
@@ -377,7 +377,7 @@
 	<control>
 		<description>Progress background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>2576</posX>
 		<posY>480</posY>
 		<width>622</width>

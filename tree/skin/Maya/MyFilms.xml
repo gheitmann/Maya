@@ -44,7 +44,7 @@
 			<type>image</type>
 			<width>911</width>
 			<height>512</height>
-			<texture>bg.jpg</texture>    
+			texturebg.jpgbg.jpg    
 		</control>
 -->
 
@@ -92,7 +92,7 @@
 			<id>0</id>
 			<width>911</width>
 			<height>512</height>
-			<texture>bg.jpg</texture>
+			texturebg.jpgbg.jpg
 			<colordiffuse>c0ffffff</colordiffuse>
 			<visible>!facadeview.filmstrip</visible>
 			<animation effect="fade" start="0" end="100" time="250">Visible</animation>
@@ -116,11 +116,11 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>4</posY>
 			<label>#header.label</label>
-			<font>font28</font>
+			<font>font24</font>
 			<align>left</align>
 			<!-- <visible>!facadeview.bigicons+!facadeview.smallicons</visible> -->
 			<textcolor>60ffffff</textcolor>
@@ -277,7 +277,7 @@
 			<posY>448</posY>
 			<width>1195</width>
 			<height>71</height>
-			<texture>gradient.png</texture>
+			texturegradient.pnggradient.png
 			<visible>facadeview.filmstrip</visible>
 		</control>
 		<control>
@@ -298,7 +298,7 @@
 		<control>
 			<type>label</type>
 			<description>Year and Genre and Runtime (Filmstrip)</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>500</posY>
 			<width>868</width>
@@ -314,7 +314,7 @@
 		<control>
 			<type>label</type>
 			<description>Runtime and rating (Filmstrip)</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>793</posX>
 			<posY>494</posY>
 			<width>157</width>
@@ -331,7 +331,7 @@
 		<control>
 			<type>image</type>
 			<description>thumb Logos ID 2001 (Filmstrip)</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>14</posX>
 			<posY>491</posY>
 			<width>534</width>
@@ -348,7 +348,7 @@
 		<control>
 			<type>image</type>
 			<description>thumb Logos ID 2002 (Filmstrip)</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>14</posX>
 			<posY>491</posY>
 			<width>534</width>
@@ -365,7 +365,7 @@
 		<control>
 			<type>image</type>
 			<description>thumb Logos ID 2003 (Filmstrip)</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>14</posX>
 			<posY>491</posY>
 			<width>534</width>
@@ -383,7 +383,7 @@
 		<control>
 			<type>image</type>
 			<description>thumb Logos ID 2012 (Filmstrip)</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>14</posX>
 			<posY>491</posY>
 			<width>534</width>
@@ -399,7 +399,7 @@
 		</control>
 		<control>
 			<type>imagelist</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>800</posX>
 			<posY>495</posY>
 			<width>215</width>
@@ -431,7 +431,7 @@
 			<posY>34</posY>
 			<width>674</width>
 			<height>545</height>
-			<texture>bg_facade.png</texture>
+			texturebg_facade.pngbg_facade.png
 			<visible>facadeview.list</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
 			<animation effect="fade" time="250">WindowClose</animation>	
@@ -444,7 +444,7 @@
 			<posY>33</posY>
 			<width>308</width>
 			<height>38</height>
-			<texture>bg_facade_line_nofocus.png</texture>
+			texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 			<colordiffuse>77ffffff</colordiffuse>
 			<visible>facadeview.list</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -467,7 +467,7 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>900</posX>
 			<posY>493</posY>
 			<font>font12</font>
@@ -482,11 +482,11 @@
 		<control>
 			<description>Current program title</description>
 			<type>label</type>
-			<id>1027</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>345</posY>
 			<width>534</width>
-			<font>font22</font>
+			<font>font24</font>
 			<label>#myfilms.user.mastertitle.value</label>
 			<visible>facadeview.list+control.hasfocus(50)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -510,7 +510,7 @@
 		<control>
 			<description>Runtime value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>398</posY>
 			<width>534</width>
@@ -524,7 +524,7 @@
 		<control>
 			<description>RatingValue</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>199</posX>
 			<posY>321</posY>
 			<label>(#myfilms.db.rating.value)</label>
@@ -559,7 +559,7 @@
 		<control>
 			<description>Movie available Info Label</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>539</posX>
 			<!-- <posX>519</posX> -->
 			<posY>481</posY>
@@ -572,7 +572,7 @@
 		<control>
 			<description>Movie unavailable Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<!-- <posX>558</posX> -->
 			<posX>575</posX>
 			<posY>481</posY>
@@ -587,7 +587,7 @@
 		<control>
 			<description>Movie available Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>575</posX>
 			<posY>481</posY>
 			<width>14</width>
@@ -668,7 +668,7 @@
 		<control>
 			<description>Trailer available Info Label</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>539</posX>
 			<!-- <posX>519</posX> -->
 			<posY>496</posY>
@@ -681,7 +681,7 @@
 		<control>
 			<description>Trailer Count</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>524</posX>
 			<posY>496</posY>
 			<width>57</width>
@@ -693,7 +693,7 @@
 		<control>
 			<description>Trailer unavailable Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<!-- <posX>558</posX> -->
 			<posX>575</posX>
 			<posY>496</posY>
@@ -709,7 +709,7 @@
 		<control>
 			<description>Trailer available Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>575</posX>
 			<posY>496</posY>
 			<width>14</width>
@@ -731,7 +731,7 @@
 			<posY>34</posY>
 			<width>674</width>
 			<height>545</height>
-			<texture>bg_facade.png</texture>
+			texturebg_facade.pngbg_facade.png
 			<visible>facadeview.smallicons|facadeview.largeicons</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
 		</control>
@@ -742,7 +742,7 @@
 			<posY>33</posY>
 			<width>562</width>
 			<height>38</height>
-			<texture>bg_facade_line_nofocus.png</texture>
+			texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 			<colordiffuse>77ffffff</colordiffuse>
 			<visible>facadeview.smallicons|facadeview.largeicons</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -754,18 +754,18 @@
 			<posY>484</posY>
 			<width>1195</width>
 			<height>43</height>
-			<texture>gradient.png</texture>
+			texturegradient.pnggradient.png
 			<visible>facadeview.smallicons|facadeview.largeicons</visible>
 		</control> -->
 		<control>
 			<type>label</type>
 			<description>Title (Thumbs)</description>
-			<id>1027</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>21</posY>
 			<width>868</width>
 			<align>center</align>
-			<font>font20</font>
+			<font>font18</font>
 			<label>#myfilms.user.mastertitle.value</label>
 			<visible>[facadeview.smallicons|facadeview.largeicons]+[control.hasfocus(50)]</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -773,7 +773,7 @@
 		<control>
 			<type>label</type>
 			<description>Year and Genre and Runtime (Thumbs)</description>
-			<id>1027</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>41</posY>
 			<width>868</width>
@@ -786,7 +786,7 @@
 		</control> 
 		<!-- <control>
 			<type>label</type>
-			<id>2073</id>
+			<id>0</id>
 			<posX>842</posX>
 			<posY>41</posY>
 			<font>font10</font>
@@ -798,7 +798,7 @@
 		</control> -->
 		<control>
 			<type>label</type>
-			<id>2073</id>
+			<id>0</id>
 			<posX>7</posX>
 			<posY>497</posY>
 			<font>font10</font>
@@ -838,7 +838,7 @@
 		<control>
 			<description>Cover Art for Groups</description>
 			<type>image</type>
-			<id>1020</id>
+			<id>0</id>
 			<keepaspectratio>yes</keepaspectratio>
 			<posX>44</posX> 
 			<posY>63</posY> 
@@ -879,7 +879,7 @@
 		<control>
 			<description>Cover Art Glass Overlay</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<keepaspectratio>no</keepaspectratio>
 			<posX>21</posX>
 			<posY>59</posY>
@@ -941,7 +941,7 @@
 
 		<control>
 			<type>imagelist</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>324</posY>
 			<width>215</width>
@@ -1021,7 +1021,7 @@
 			<posY>2</posY>
 			<width>297</width>
 			<height>508</height>
-			<texture>bg_left.png</texture>
+			texturebg_left.pngbg_left.png
 			<colordiffuse>ffffffff</colordiffuse>
 			<animation effect="fade" time="50">WindowClose</animation>
 		</control>
@@ -1048,19 +1048,19 @@
 			<animation effect="fade" time="250" start="75" reversible="false">WindowOpen</animation>
 			<control>
 				<type>image</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>0</posX>
 				<posY>0</posY>
 				<width>297</width>
 				<height>512</height>
-				<texture>bg_left.png</texture>
+				texturebg_left.pngbg_left.png
 				<colordiffuse>ffffffff</colordiffuse>
 				<visible>!control.hasfocus(50)</visible>
 			</control>
 
 			<control>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>21</posX>
 				<posY>25</posY>
 				<label>924</label>
@@ -1070,7 +1070,7 @@
 			</control> 
 			<control>
 				<type>image</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>0</posX>
 				<posY>33</posY>
 				<width>274</width>
@@ -1161,7 +1161,7 @@
 					<onright>50</onright>
 					<onup>8</onup>
 					<ondown>10012</ondown>
-					<texture>bg_facade_line_nofocus.png</texture>
+					texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 				</control>
 <!--
 				<control>
@@ -1170,7 +1170,7 @@
 					<id>0</id>
 					<height>9</height>
 					<width>39</width>
-					<texture>bg_facade_line_nofocus.png</texture>
+					texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 				</control> 
 -->
 				<control>
@@ -1302,7 +1302,7 @@
     <control>
       <description>compat stub 2001</description>
       <type>image</type>
-      <id>2001</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1</width>
@@ -1312,7 +1312,7 @@
     <control>
       <description>compat stub 2002</description>
       <type>image</type>
-      <id>2002</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1</width>
@@ -1322,7 +1322,7 @@
     <control>
       <description>compat stub 2003</description>
       <type>image</type>
-      <id>2003</id>
+      <id>0</id>
       <posX>0</posX>
       <posY>0</posY>
       <width>1</width>

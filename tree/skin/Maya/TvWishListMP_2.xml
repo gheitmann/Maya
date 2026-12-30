@@ -31,7 +31,7 @@
       <textureNoFocus>Action_nofocus.png</textureNoFocus>
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <width>1366</width>
         <height>768</height>
         <texture>white.png</texture>
@@ -44,7 +44,7 @@
         <posY>167</posY>
         <width>340</width>
         <height>540</height>
-        <texture>Backslide.png</texture>
+        textureBackslide.pngBackslide.png
         <animation effect="Slide" reversible="FALSE" start="-300,0" time="70">Visible</animation>
         <animation effect="Slide" end="-300,0" reversible="FALSE" time="70">Hidden</animation>
         <colorDiffuse>fffffffff</colorDiffuse>
@@ -174,7 +174,7 @@
       <posY>529</posY>
       <width>166</width>
       <height>166</height>
-      <texture>TvWishList.Icon.png</texture>
+      textureTvWishList.Icon.pngTvWishList.Icon.png
     </control>
     <control>
       <id>22</id>

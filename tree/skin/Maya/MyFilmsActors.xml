@@ -33,7 +33,7 @@
 			<type>image</type>
 			<width>911</width>
 			<height>512</height>
-			<texture>bg.jpg</texture>    
+			texturebg.jpgbg.jpg    
 		</control>
 -->
 		<control>
@@ -80,7 +80,7 @@
 			<id>0</id>
 			<width>911</width>
 			<height>512</height>
-			<texture>bg.jpg</texture>
+			texturebg.jpgbg.jpg
 			<colordiffuse>c0ffffff</colordiffuse>
 			<visible>!facadeview.filmstrip</visible>
 			<animation effect="fade" start="0" end="100" time="250">Visible</animation>
@@ -104,11 +104,11 @@
 		</control>
 		<control>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>4</posY>
 			<label>#header.label</label>
-			<font>font28</font>
+			<font>font24</font>
 			<align>left</align>
 			<!-- <visible>!facadeview.bigicons+!facadeview.smallicons</visible> -->
 			<textcolor>60ffffff</textcolor>
@@ -323,7 +323,7 @@
 			<posY>34</posY>
 			<width>674</width>
 			<height>545</height>
-			<texture>bg_facade.png</texture>
+			texturebg_facade.pngbg_facade.png
 			<visible>facadeview.list</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
 			<animation effect="fade" time="250">WindowClose</animation>	
@@ -336,7 +336,7 @@
 			<posY>33</posY>
 			<width>308</width>
 			<height>38</height>
-			<texture>bg_facade_line_nofocus.png</texture>
+			texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 			<colordiffuse>77ffffff</colordiffuse>
 			<visible>facadeview.list</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -360,11 +360,11 @@
 		<control>
 			<description>Current program title</description>
 			<type>label</type>
-			<id>1027</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>345</posY>
 			<width>534</width>
-			<font>font22</font>
+			<font>font24</font>
 			<label>ToChange - #myfilms.translatedtitle</label>
 			<visible>facadeview.list+control.hasfocus(10401)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -414,7 +414,7 @@
 			<posY>34</posY>
 			<width>674</width>
 			<height>545</height>
-			<texture>bg_facade.png</texture>
+			texturebg_facade.pngbg_facade.png
 			<visible>facadeview.smallicons|facadeview.largeicons</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
 		</control>
@@ -425,7 +425,7 @@
 			<posY>33</posY>
 			<width>562</width>
 			<height>38</height>
-			<texture>bg_facade_line_nofocus.png</texture>
+			texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 			<colordiffuse>77ffffff</colordiffuse>
 			<visible>facadeview.smallicons|facadeview.largeicons</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -437,18 +437,18 @@
 			<posY>484</posY>
 			<width>1195</width>
 			<height>43</height>
-			<texture>gradient.png</texture>
+			texturegradient.pnggradient.png
 			<visible>facadeview.smallicons|facadeview.largeicons</visible>
 		</control> -->
 		<control>
 			<type>label</type>
 			<description>Title (Thumbs)</description>
-			<id>1027</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>21</posY>
 			<width>868</width>
 			<align>center</align>
-			<font>font20</font>
+			<font>font18</font>
 			<label>#myfilms.translatedtitle</label>
 			<visible>[facadeview.smallicons|facadeview.largeicons]+[control.hasfocus(10401)]</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -456,7 +456,7 @@
 		<control>
 			<type>label</type>
 			<description>Year and Genre and Runtime (Thumbs)</description>
-			<id>1027</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>41</posY>
 			<width>868</width>
@@ -469,7 +469,7 @@
 		</control> 
 		<!-- <control>
 			<type>label</type>
-			<id>2073</id>
+			<id>0</id>
 			<posX>842</posX>
 			<posY>41</posY>
 			<font>font10</font>
@@ -481,7 +481,7 @@
 		</control> -->
 		<control>
 			<type>label</type>
-			<id>2073</id>
+			<id>0</id>
 			<posX>7</posX>
 			<posY>497</posY>
 			<font>font10</font>
@@ -522,7 +522,7 @@
 		<control>
 			<description>Cover Art Glass Overlay</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>21</posX>
 			<posY>59</posY>
 			<width>201</width>
@@ -539,7 +539,7 @@
 			<posY>2</posY>
 			<width>297</width>
 			<height>508</height>
-			<texture>bg_left.png</texture>
+			texturebg_left.pngbg_left.png
 			<colorDiffuse>ffffffff</colorDiffuse>
 			<animation effect="fade" time="50">WindowClose</animation>
 		</control>
@@ -566,19 +566,19 @@
 			<animation effect="fade" time="250" start="75" reversible="false">WindowOpen</animation>
 			<control>
 				<type>image</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>0</posX>
 				<posY>0</posY>
 				<width>297</width>
 				<height>512</height>
-				<texture>bg_left.png</texture>
+				texturebg_left.pngbg_left.png
 				<colorDiffuse>ffffffff</colorDiffuse>
 				<visible>!control.hasfocus(10401)</visible>
 			</control>
 
 			<control>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>21</posX>
 				<posY>25</posY>
 				<label>924</label>
@@ -588,7 +588,7 @@
 			</control> 
 			<control>
 				<type>image</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>0</posX>
 				<posY>33</posY>
 				<width>274</width>
@@ -672,7 +672,7 @@
 					<onright>10401</onright>
 					<onup>5</onup>
 					<ondown>10012</ondown>
-					<texture>bg_facade_line_nofocus.png</texture>
+					texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 				</control>
 				<control>
 					<description>Trailer</description>

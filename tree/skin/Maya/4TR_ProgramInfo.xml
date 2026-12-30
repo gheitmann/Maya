@@ -28,7 +28,7 @@
 	<control>
 		<description>listcontrol background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>524</posX>
         <posY>153</posY>
 		<width>725</width>
@@ -41,7 +41,7 @@
 	<control>
 		<description>listcontrol background info</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>524</posX>
         <posY>678</posY>
 		<width>725</width>

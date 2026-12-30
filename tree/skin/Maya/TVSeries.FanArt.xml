@@ -37,7 +37,7 @@
       <width>1280</width>
       <height>720</height>
       <dimColor>50ffffff</dimColor>
-      <texture>TVSeries\Backgroundtop.moretrans.png</texture>
+      textureBackgroundtop.moretrans.pngTVSeries\Backgroundtop.moretrans.png
     </control>
  
      <control>
@@ -115,7 +115,7 @@
         <posY>78</posY>
         <width>367</width>
         <height>591</height>
-        <texture>Backslide.png</texture>
+        textureBackslide.pngBackslide.png
         <colorDiffuse>fffffffff</colorDiffuse>
         <visible>!Control.HasFocus(50)</visible>
         <animation effect="slide" time="450" start="-300,0" reversible="false">visible</animation>

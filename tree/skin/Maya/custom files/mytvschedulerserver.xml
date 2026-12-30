@@ -26,7 +26,7 @@
 	<control>
 		<description>listcontrol background info</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>524</posX>
         <posY>678</posY>
 		<width>725</width>
@@ -39,7 +39,7 @@
 	<control>
 		<description>Selected item Label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>555</posX>
 		<posY>142</posY>
 		<width>663</width>
@@ -54,7 +54,7 @@
 	<control>
 		<description>Selected item Label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>555</posX>
 		<posY>142</posY>
 		<width>663</width>
@@ -69,7 +69,7 @@
 	<control>
 		<description>Number of Files Label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1216</posX>
 		<posY>690</posY>
 		<align>right</align>
@@ -149,7 +149,7 @@
 		<animation effect="zoom" start="100,100" end="200,200" center="683,384" time="200" reversible="false">Hidden</animation>
 		
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>512</posX>
 			<posY>64</posY>
@@ -162,7 +162,7 @@
 		<control>
 			<description>Heading text label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>567</posX>
 			<posY>110</posY>
 			<label>924</label>
@@ -339,7 +339,7 @@
 	</control>		
 
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<animation effect="slide" start="-60,0" end="0,0" tween="quadratic" easing="in" time="400" delay="600">WindowOpen</animation>
 		<animation effect="slide" start="0,0" end="-60,0" tween="quadratic" easing="in" time="400" delay="100">WindowClose</animation>
 		<type>image</type>

@@ -30,7 +30,7 @@
         <posX>398</posX>
         <posY>274</posY>
 	<width>583</width>
-        <font>font22</font>
+        <font>font24</font>
         <textcolor>ff393939</textcolor>
     </control>
 
@@ -69,7 +69,7 @@
       <posY>341</posY>
       <label>Dit is een label!!!</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
     <control>
       <type>image</type>
@@ -90,7 +90,7 @@
       <posY>482</posY>
       <label>comment</label>
       <textcolor>FF393939</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
     </control>
 
     <control>

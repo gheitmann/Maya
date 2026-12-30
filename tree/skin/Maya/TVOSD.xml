@@ -141,7 +141,7 @@
     <control>
 		<description>Audio label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<width>400</width>
 		<posX>340</posX>
 		<posY>354</posY>
@@ -154,7 +154,7 @@
     <control>
 		<description>Video label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<width>400</width>
 		<posX>340</posX>
 		<posY>354</posY>
@@ -327,7 +327,7 @@
 		<width>53</width>
 		<height>20</height>
 		<type>image</type>
-		<id>999</id>
+		<id>0</id>
 		<texture>osd_collapse_icon.png</texture>
 		<visible>!Control.HasFocus(990) + window.isosdvisible</visible>
 	</control>
@@ -463,7 +463,7 @@
     <control>
       <description>Sub Menu Background (subtitles)</description>
       <type>image</type>
-      <id>302</id>
+      <id>0</id>
       <posX>782</posX>
       <posY>-2000</posY>
       <width>462</width>

@@ -39,12 +39,12 @@
 
 	<control>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>690</posX>
 		<posY>60</posY>
 		<width>580</width>
 		<height>70</height>
-		<texture>dialogprogressbg.png</texture>
+		texturedialogprogressbg.pngdialogprogressbg.png
 		<align>right</align>
 		<visible>Control.HasFocus(50)</visible>
 		<animation effect="slide" time="500" tween="quadratic" easing="out" reversible="false" start="697,0" end="0,0">visible</animation>
@@ -54,7 +54,7 @@
 	<control>
 		<description>Selected item Label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>80</posY>
 		<align>left</align>
@@ -94,7 +94,7 @@
 				<animation effect="fade" time="200">Hidden</animation>
 				<animation effect="zoom" start="100,100" end="200,200" center="683,384" time="200">Hidden</animation>
                 <control>
-                    <id>1</id>
+                    <id>0</id>
                     <type>image</type>
                     <visible>!Control.HasFocus(50)</visible>
                     <posX>512</posX>
@@ -104,7 +104,7 @@
                     <texture>menu_bg.png</texture>
                 </control>
 					<control>
-						<id>1</id>
+						<id>0</id>
 						<description>Heading text label</description>
 						<type>label</type>
 						<posX>567</posX>

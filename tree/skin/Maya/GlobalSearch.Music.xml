@@ -72,7 +72,7 @@
             <animation effect="Fade" time="100">WindowClose</animation>
         </control>
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>listcontrol background info</description>
             <type>image</type>
             <posX>524</posX>
@@ -87,7 +87,7 @@
 	<control>
 		<description>Selected item Label</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>554</posX>
 		<posY>142</posY>
 		<width>665</width>
@@ -102,7 +102,7 @@
 	<control>
 		<description>Number of Files Label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1216</posX>
 		<posY>690</posY>
 		<align>right</align>
@@ -162,7 +162,7 @@
 		<animation effect="zoom" start="100,100" end="200,200" center="683,384" time="200" reversible="false">Hidden</animation>
 		
 		<control>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>512</posX>
 		<posY>64</posY>
@@ -175,7 +175,7 @@
 				<control>
 				<description>Heading text label</description>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>567</posX>
 				<posY>110</posY>
 				<label>924</label>
@@ -335,7 +335,7 @@
         <import>common.facade.music.xml</import>	
 		
         <control>
-            <id>1</id>
+            <id>0</id>
             <type>image</type>
             <visible>Control.HasFocus(50)</visible>
             <posX>0</posX>
@@ -377,7 +377,7 @@
 		<animation effect="fade" time="100">WindowClose</animation>
 		<description>Cover Art overlay</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>92</posX>
 		<posY>169</posY>
 		<width>350</width>

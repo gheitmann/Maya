@@ -199,7 +199,7 @@
 		<animation effect="fade" time="200" reversible="false">Hidden</animation>
 		<animation effect="zoom" start="100,100" end="200,200" center="683,384" time="200" reversible="false">Hidden</animation>	
 		<control>
-			<id>1</id>
+			<id>0</id>
 			<type>image</type>
 			<posX>512</posX>
 			<posY>64</posY>
@@ -212,7 +212,7 @@
 		<control>
 			<description>Heading text label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>567</posX>
 			<posY>110</posY>
 			<label>924</label>
@@ -433,7 +433,7 @@
 	
 		<control>
 			<type>imagelist</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>704</posX>
 			<posY>430</posY>
 			<width>185</width>
@@ -695,7 +695,7 @@
 </control>
 	
 	<control>
-		<id>1</id>
+		<id>0</id>
 		<type>image</type>
 		<posX>0</posX>
 		<posY>325</posY>

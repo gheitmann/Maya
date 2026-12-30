@@ -38,7 +38,7 @@
 		<posY>179</posY>
 		<width>1354</width>
 		<height>562</height>
-		<texture>panel_thumbs_noinfo.png</texture>
+		texturepanel_thumbs.pngpanel_thumbs_noinfo.png
 		<visible>[facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50)</visible>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -52,7 +52,7 @@
 		<posY>348</posY>
 		<width>1354</width>
 		<height>393</height>
-		<texture>panel_filmstrip.png</texture>
+		
 		<visible>[facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>

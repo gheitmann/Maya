@@ -136,7 +136,7 @@
       <posY>533</posY>
       <width>166</width>
       <height>166</height>
-      <texture>TvWishList.Icon.png</texture>
+      textureTvWishList.Icon.pngTvWishList.Icon.png
     </control>
     <control>
       <id>22</id>

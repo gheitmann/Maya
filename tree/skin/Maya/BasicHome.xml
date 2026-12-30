@@ -946,7 +946,7 @@
 <control>
 	<description>RSS background</description>
 	<type>image</type>
-	<id>1</id>
+	<id>0</id>
 	<posX>0</posX>
 	<posY>738</posY>
 	<width>1366</width>
@@ -960,7 +960,7 @@
 <control>
 	<description>RSS image</description>
 	<type>image</type>
-	<id>1</id>
+	<id>0</id>
 	<posX>0</posX>
 	<posY>625</posY>
 	<width>140</width>
@@ -975,7 +975,7 @@
 <control>
 	<description>RSS items</description>
 	<type>fadelabel</type>
-	<id>1</id>
+	<id>0</id>
 	<posX>15</posX>
 	<posY>743</posY>
 	<width>1336</width>

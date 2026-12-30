@@ -28,7 +28,7 @@
 	<control>
 		<description>sleep time label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>391</posX>
 		<posY>275</posY>
 		<label>#currentsleeptime</label>
@@ -67,7 +67,7 @@
 	<control>
 		<description>label1</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>480</posX>
 		<posY>121</posY>
 		<label>865</label>

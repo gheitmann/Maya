@@ -120,7 +120,7 @@
                 <height>600</height>
                 <nextblocky>100</nextblocky>
                 <texturefocus>panel_focus.png</texturefocus>
-                <texture>panel_focus.png</texture>
+                texturepanel_focus.pngpanel_focus.png
                 <font>font18</font>
                 <textcolor>ff000000</textcolor>
                 <onback>2</onback>

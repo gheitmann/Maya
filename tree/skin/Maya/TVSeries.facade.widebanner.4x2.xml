@@ -26,7 +26,7 @@
 
     <height>150</height>
 
-    <texture>listscroller_bg.png</texture>
+    texturelistscroller_bg.pnglistscroller_bg.png
 
     <visible>facadeview.list+string.contains(#scrolling.up,yes)|string.contains(#scrolling.down,yes)</visible>
 
@@ -42,7 +42,7 @@
 
     <type>label</type>
 
-    <id>1</id>
+    <id>0</id>
 
     <posX>189</posX>
 
@@ -52,7 +52,7 @@
 
     <height>68</height>
 
-    <font>TitanLight32</font>
+    <font>font24</font>
 
     <textcolor>ff000000</textcolor>
 
@@ -94,7 +94,7 @@
 
     <textcolor>FFFFFFFF</textcolor>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
 	  <visible>control.isvisible(1237)</visible>
 
@@ -126,7 +126,7 @@
 
     <align>left</align>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
     <textcolor>000000</textcolor>
 
@@ -162,7 +162,7 @@
 
     <textcolor>FFFFFFFF</textcolor>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
 	  <visible>control.isvisible(1238)+control.isvisible(1242)</visible>
 
@@ -188,7 +188,7 @@
 
     <align>left</align>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
     <textcolor>000000</textcolor>
 
@@ -226,7 +226,7 @@
 
     <textcolor>FFFFFFFF</textcolor>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
 		<visible>Control.IsVisible(1239)+facadeview.list</visible>
 
@@ -244,7 +244,7 @@
 
 		<description>Episodes count</description>
 
-		<id>640</id>
+		<id>0</id>
 
 	  <posX>68</posX>
 
@@ -252,7 +252,7 @@
 
     <align>left</align>
 
-    <font>TitanLight12</font>
+    <font>font12</font>
 
     <textcolor>000000</textcolor>
 
@@ -278,7 +278,7 @@
 
     <type>image</type>
 
-    <id>1</id>
+    <id>0</id>
 
 		<posX>869</posX>
 

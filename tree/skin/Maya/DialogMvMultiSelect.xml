@@ -90,7 +90,7 @@
 
         <width>413</width>
 
-        <font>fontB12</font>
+        <font>font12</font>
 
         <textcolor>black</textcolor>
 
@@ -182,7 +182,7 @@
 
         <height>48</height>
 
-        <font>TitanLight14</font>
+        <font>font14</font>
 
         <textalign>center</textalign>
 
@@ -222,7 +222,7 @@
 
         <height>48</height>
 
-        <font>TitanLight14</font>
+        <font>font14</font>
 
         <textalign>center</textalign>
 

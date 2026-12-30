@@ -214,7 +214,7 @@
       <posX>409</posX>
       <posY>577</posY>
       <width>546</width>
-      <font>fontB12</font>
+      <font>font12</font>
       <textcolor>ff393939</textcolor>
       <align>center</align>
       <animation effect="fade" time="250">WindowOpen</animation>

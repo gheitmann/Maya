@@ -30,7 +30,7 @@
 	<control>
 		<description>listcontrol background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>524</posX>
         <posY>173</posY>
 		<width>725</width>
@@ -239,7 +239,7 @@
 	<control>
 		<description>Number of Files Label</description>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1216</posX>
 		<posY>690</posY>
 		<align>right</align>
