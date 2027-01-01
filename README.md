@@ -16,9 +16,9 @@ custom MayaType fonts, weather media, logos and plugin window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Maya-1.0.2.6-MP139.mpe1`, 81,247,966 bytes, 2,093 files |
+| Package | `Maya-1.0.3.2-MP139.mpe1`, 81,252,596 bytes, 2,095 files |
 | Extension GUID | `9f1e9fd5-bab9-4827-b8cc-4fc4cf0f25fe` |
-| SHA-256 | `a1de2316750000a3a1630b710b177f52271882afae201b5ca2f1d5b525fbedd8` |
+| SHA-256 | `5f103e1fe5b262c19346976e4ec4bea7d8a5a30eaf1055c2b367c640a011c38a` |
 | Static audit | 308 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 92 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Maya using theme Skin default`; real skin loaded (`Skin Folder ...\data\skin\Maya`); Maya BasicHome plugin logs `Skin found`; Basic Home renders dynamic config menu around selected Live TV (Weather, Plugins, Live TV, Series, Movies), clock/date; original gamepad/remote action handling active |
 
