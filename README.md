@@ -1,5 +1,13 @@
 # Maya for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/skins/widescreen/maya-skin
+- Original author(s): Team Maya (Joost, Nico & Dennis)
+- Licence: GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Unofficial port of the **Maya** skin (1.0.0.604 by Team Maya) to MediaPortal
 1.39, x86 and x64. Maya is a 1366x768 skin with blue light-ray backgrounds,
 custom MayaType fonts, weather media, logos and plugin window skins.
